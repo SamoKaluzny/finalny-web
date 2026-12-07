@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>axidrain's network - community</title>
+    <link rel="icon" type="image/png" href="img/itunes1.ico">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="background">
+        <img src="img/miscellaneous_122.jpg" class="main-bg">
+        <img src="img/fish1.png" class="fish">
+        <img src="img/bubble1.png" class="bubble">
+        <img src="img/bubble2.png" class="bubble2">
+        <img src="img/waterworld1.png" class="waterworld">
+    </div>
+
+
+    <!-- NAVIGATION -->
+    <div class="navigation">
+
+        <nav class="main-nav">
+            <a href="index.html">home</a>
+            <a href="about.html">about</a>
+            <a href="community.html">community</a>
+            <a href="messages.html">messages</a>
+            <a href="store.html">store</a>
+        </nav>
+
+        <div class="left-buttons">
+            <button class="round-button">♪</button>
+            <button class="round-button">☁</button>
+        </div>
+
+        <div class="contact">
+            <span>contact me?</span>
+
+            <div class="contact-buttons">
+
+                <button class="round-button contact-icon" aria-label="Email">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <rect x="3" y="5" width="18" height="14" rx="1"
+                            stroke="currentColor" stroke-width="2"/>
+                        <path d="M3 6L12 13L21 6"
+                            stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </button>
+
+                <button class="round-button contact-icon" aria-label="Profile">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="8" r="5"/>
+                        <path d="M3 22C3 16.5 6.5 13 12 13S21 16.5 21 22Z"/>
+                    </svg>
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- COMMUNITY CONTENT -->
+    <main class="community-page">
+
+        <!-- SUBMIT BUTTON -->
+        <a
+            href="mailto:tvoj@email.com?subject=Community%20art%20submission"
+            class="community-submit"
+        >
+            submit your art here ✎
+        </a>
+
+
+        <!-- CATEGORY FILTERS -->
+        <div class="community-categories">
+
+            <button class="category-button active" data-filter="all">
+                all
+            </button>
+
+            <button class="category-button" data-filter="graphic">
+                graphic artworks
+            </button>
+
+            <button class="category-button" data-filter="paintings">
+                paintings
+            </button>
+
+            <button class="category-button" data-filter="music">
+                music
+            </button>
+
+            <button class="category-button" data-filter="other">
+                other art
+            </button>
+
+        </div>
+
+
+        <!-- GALLERY -->
+        <section class="community-gallery">
+
+            <button class="gallery-arrow gallery-prev" aria-label="Previous artworks">
+                ‹
+            </button>
+
+            <div class="gallery-window">
+
+                <div class="gallery-track">
+
+                    <!-- GRAPHIC ARTWORK 1 -->
+                    <article class="community-card" data-category="graphic">
+
+                        <div class="community-card-image">
+                            <img
+                                src="img/artwork-1.jpg"
+                                alt="Community artwork by luc6sz"
+                                class="lightbox-trigger"
+                            >
+                        </div>
+
+                        <div class="community-card-info">
+                            <p>design by <strong>luc6sz</strong></p>
+                            <span>uploaded: 24. 11. 2026</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- GRAPHIC ARTWORK 2 -->
+                    <article class="community-card" data-category="graphic">
+
+                        <div class="community-card-image">
+                            <img
+                                src="img/artwork-2.jpg"
+                                alt="Community artwork by mewgumi"
+                                class="lightbox-trigger"
+                            >
+                        </div>
+
+                        <div class="community-card-info">
+                            <p>design by <strong>mewgumi</strong></p>
+                            <span>uploaded: 20. 11. 2026</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- PAINTING -->
+                    <article class="community-card" data-category="paintings">
+
+                        <div class="community-card-image">
+                            <img
+                                src="img/artwork-3.webp"
+                                alt="Painting by orlxa"
+                                class="lightbox-trigger"
+                            >
+                        </div>
+
+                        <div class="community-card-info">
+                            <p>painting by <strong>orlxa</strong></p>
+                            <span>uploaded: 20. 11. 2026</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- MUSIC 1 -->
+                    <article class="community-card" data-category="music">
+
+                        <a
+                            href="https://open.spotify.com/"
+                            class="community-card-image music-card-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Listen to Sound Chip Radio"
+                        >
+                            <img
+                                src="img/artwork-4.webp"
+                                alt="Sound Chip Radio music cover"
+                            >
+                        </a>
+
+                        <div class="community-card-info">
+                            <p>music by <strong>sound chip radio</strong></p>
+                            <span>uploaded: 18. 11. 2026</span>
+
+                            <a
+                                href="https://open.spotify.com/album/7yMGPUYSDicXjf7ywVqmA2?si=bypLLlztSeqcwaQ8MkKdyQ"
+                                class="community-listen"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                listen ♫
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- OTHER ART -->
+                    <article class="community-card" data-category="other">
+
+                        <div class="community-card-image">
+                            <img
+                                src="img/artwork-5.jpg"
+                                alt="Other community art"
+                                class="lightbox-trigger"
+                            >
+                        </div>
+
+                        <div class="community-card-info">
+                            <p>created by <strong>unknown artist</strong></p>
+                            <span>uploaded: 15. 11. 2026</span>
+                        </div>
+
+                    </article>
+
+
+                    <!-- MUSIC 2 -->
+                    <article class="community-card" data-category="music">
+
+                        <a
+                            href="https://open.spotify.com/"
+                            class="community-card-image music-card-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Listen to Boy 2000"
+                        >
+                            <img
+                                src="img/artwork-6.jpg"
+                                alt="Boy 2000 music cover"
+                            >
+                        </a>
+
+                        <div class="community-card-info">
+                            <p>music by <strong>boy 2000</strong></p>
+                            <span>uploaded: 19. 11. 2026</span>
+
+                            <a
+                                href="https://open.spotify.com/album/4WNXRDoTbacgBDmT6OD8ze?si=vhR64g6JS164xHOSTxLscA"
+                                class="community-listen"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                listen ♫
+                            </a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <button class="gallery-arrow gallery-next" aria-label="Next artworks">
+                ›
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- ARTWORK LIGHTBOX -->
+    <div class="artwork-lightbox" id="artworkLightbox">
+
+        <button class="lightbox-close" aria-label="Close">
+            ×
+        </button>
+
+        <img src="" alt="Artwork preview" id="lightboxImage">
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <span class="footer-logo">aqua world</span>
+
+            <span class="footer-divider">|</span>
+
+            <span class="footer-copy">
+                © 2026 All rights reserved.
+            </span>
+
+            <span class="footer-divider">|</span>
+
+            <a href="mailto:tvoj@email.com">contact</a>
+
+        </div>
+
+        <div class="footer-bottom">
+            made with love & a little bit of nostalgia
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
